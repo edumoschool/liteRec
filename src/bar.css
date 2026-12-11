@@ -1,0 +1,18 @@
+html, body.bar-body { margin: 0; height: 100%; background: transparent; overflow: hidden; font: 13px/1 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; color: #e7eaf0; user-select: none; }
+#bar { height: 100%; display: flex; align-items: center; justify-content: center; padding: 4px; box-sizing: border-box; }
+.pill { width: 100%; height: 46px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; padding: 0 8px 0 16px; border-radius: 23px; background: rgba(20, 23, 29, 0.96); border: 1px solid #2d3440; cursor: default; }
+.rec { width: 11px; height: 11px; border-radius: 50%; background: #ff4d4f; box-shadow: 0 0 0 4px rgba(255, 77, 79, .18); animation: pulse 1.6s ease-in-out infinite; flex: none; }
+.rec.paused { background: #8b94a5; box-shadow: none; animation: none; }
+@keyframes pulse { 50% { opacity: .35; } }
+.time { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.grow { flex: 1; align-self: stretch; }
+.lbl { flex: 1; color: #aab2c0; }
+.count { width: 30px; height: 30px; border-radius: 50%; background: #ff4d4f; color: #fff; font-weight: 700; font-size: 15px; display: flex; align-items: center; justify-content: center; margin-left: -8px; }
+.b { width: 34px; height: 34px; border-radius: 17px; border: 0; background: transparent; color: #cfd5df; display: flex; align-items: center; justify-content: center; cursor: pointer; flex: none; }
+.b:hover { background: #2a303b; color: #fff; }
+.b.stop { color: #ff6b6d; }
+.b svg { width: 18px; height: 18px; }
+.warn { color: #f5a524; display: flex; }
+.warn svg { width: 16px; height: 16px; }
+.spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #3a4250; border-top-color: #5b8cff; animation: spin .8s linear infinite; margin-left: -4px; }
+@keyframes spin { to { transform: rotate(360deg); } }
